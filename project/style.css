@@ -1,0 +1,3 @@
+body { font-family: Arial, sans-serif; padding: 2rem; background:#f7f7f7; color:#222 }
+header { background: #20558eff; color: white; padding: 1rem; border-radius: 8px }
+button { padding: .6rem 1rem; border-radius: 6px; border: none; cursor: pointer }
